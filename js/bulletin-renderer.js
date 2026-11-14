@@ -500,7 +500,8 @@ class BulletinRenderer {
       { label: '가나우물', keys: ['ghanaWell'] },
       { label: '가나지하수', keys: ['ghanaWater'] },
       { label: '새생명축제', keys: ['newLifeFestival'] },
-      { label: '목적헌금', keys: ['purpose'] }
+      { label: '목적헌금', keys: ['purpose'] },
+      { label: '불우이웃돕기', keys: ['loveOffering'] }
     ];
 
     let html = '<div class="offerings-container">';
