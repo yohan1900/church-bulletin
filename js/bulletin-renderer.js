@@ -438,7 +438,7 @@ class BulletinRenderer {
     }
 
     let html = '<table class="district-table"><thead><tr>';
-    html += '<th>장소</th><th>인원</th><th>헌금</th><th>성경</th><th>다음장소</th>';
+    html += `<th>장소</th><th>인원</th><th>헌금</th><th>성경</th><th>${data.placeLabel || '다음장소'}</th>`;
     html += '</tr></thead><tbody>';
 
     data.reports.forEach(report => {
