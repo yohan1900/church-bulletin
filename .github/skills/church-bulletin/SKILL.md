@@ -184,6 +184,8 @@ argument-hint: '주보 원고 텍스트 또는 날짜'
 
 ## districtWorship (구역예배)
 
+구역보고에 구역장과 이번 장소가 포함된 경우 `showDetails: true`를 설정하고 각 보고에 `districtLeader`와 `location`을 입력한다. 표시하지 않는 기존 형식에는 `showDetails`를 생략한다.
+
 ```json
 // 비활성 (구역보고 없음)
 "districtWorship": { "enabled": false }
@@ -248,6 +250,8 @@ argument-hint: '주보 원고 텍스트 또는 날짜'
 | 꽃꽂이 | `flower` |
 | 강단화분 | `platformDecor` |
 | 어린이선교 | `childrenMission` |
+| 추수감사 | `harvestThanks` |
+| 사랑의 헌금 | `loveGift` |
 
 - 값은 **문자열 배열**: `["홍길동", "김아무개(이아무개)", "무명"]`
 - 배우자 이름은 괄호로: `"유제균(박인규)"`
