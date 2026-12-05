@@ -438,12 +438,20 @@ class BulletinRenderer {
     }
 
     let html = '<table class="district-table"><thead><tr>';
-    html += `<th>장소</th><th>인원</th><th>헌금</th><th>성경</th><th>${data.placeLabel || '다음장소'}</th>`;
+    if (data.showDetails) {
+      html += '<th>구역</th><th>구역장</th><th>장소</th>';
+    } else {
+      html += '<th>장소</th>';
+    }
+    html += `<th>인원</th><th>헌금</th><th>성경</th><th>${data.placeLabel || '다음장소'}</th>`;
     html += '</tr></thead><tbody>';
 
     data.reports.forEach(report => {
       html += '<tr>';
       html += `<td>${report.district}</td>`;
+      if (data.showDetails) {
+        html += `<td>${report.districtLeader}</td><td>${report.location}</td>`;
+      }
       html += `<td>${report.attendance}</td>`;
       html += `<td>${report.offering.toLocaleString()}</td>`;
       html += `<td>${report.scripture}</td>`;
@@ -501,8 +509,8 @@ class BulletinRenderer {
       { label: '가나지하수', keys: ['ghanaWater'] },
       { label: '새생명축제', keys: ['newLifeFestival'] },
       { label: '목적헌금', keys: ['purpose'] },
-      { label: '불우이웃돕기', keys: ['loveOffering'] },
-      { label: '사랑의 헌금', keys: ['loveOfferingDonors'] }
+      { label: '사랑의 헌금', keys: ['loveGift'] },
+      { label: '불우이웃돕기', keys: ['loveOffering'] }
     ];
 
     let html = '<div class="offerings-container">';

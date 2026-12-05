@@ -112,6 +112,7 @@
   },
   "districtWorship": {
     "enabled": true,
+    "showDetails": true,
     "reports": [
       {
         "district": "부여구역1",
@@ -306,7 +307,7 @@
       "백강구역",
       "최양숙"
     ],
-    "loveOfferingDonors": [
+    "loveGift": [
       "박세철",
       "서민자",
       "양환식(조복랑)",

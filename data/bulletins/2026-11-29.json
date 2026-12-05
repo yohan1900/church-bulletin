@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-29",
+  "volume": "6",
+  "issue": "48",
+  "title": "대림절 첫째주일",
+  "morningWorship": {
+    "leader": "이상덕 목사",
+    "order": [
+      { "type": "hymn", "label": "시작송", "content": "38장(1) (다같이)" },
+      { "type": "responsive", "label": "성시교독", "content": "115번 구주강림 1 (다같이)" },
+      { "type": "creed", "label": "신앙고백", "content": "사도신경 (다같이)" },
+      { "type": "hymn", "label": "찬송", "content": "98장 (다같이)" },
+      { "type": "prayer", "label": "중보의 기도", "content": "유제균 장로" },
+      { "type": "scripture", "label": "성경봉독", "content": "고린도전서 11 : 23–25 (사회자)" },
+      { "type": "special", "label": "특별찬송", "content": "비전찬양대" },
+      { "type": "pastoralPrayer", "label": "목양의 기도", "content": "담임목사" },
+      { "type": "sermon", "label": "설교", "content": "주님이 주시는 양식<br/>담임목사" },
+      { "type": "communion", "label": "성찬식", "content": "분병, 분잔 (다같이)" },
+      { "type": "offering", "label": "봉헌", "content": "아무 것도 염려하지 말라 (문평화 권사)" },
+      { "type": "news", "label": "교회소식", "content": "담임목사" },
+      { "type": "hymn", "label": "찬송", "content": "찬양하라 내 영혼아 (다같이)" },
+      { "type": "benediction", "label": "축복의 기도", "content": "담임목사" }
+    ],
+    "nextWeekPrayer": [
+      { "part": "1부 기도", "person": "전길식 권사" },
+      { "part": "2부 기도", "person": "박세철 장로" }
+    ],
+    "worshipCommittee": {
+      "month": "11월",
+      "ushers": "박귀원 장로, 이경은 집사",
+      "offering": "유병석 집사, 전순영 집사"
+    }
+  },
+  "eveningWorship": {
+    "enabled": true,
+    "info": "12월 선교예배",
+    "prayer": "이희경 권사",
+    "nextPrayer": "이재선 권사",
+    "scripture": "히 12 : 1–3",
+    "sermon": "믿음의 주 예수를 바라보자 (멕시코 조성출 선교사)",
+    "special": "백강구역 (다음: 규암구역)",
+    "hymns": ["511장", "354장"]
+  },
+  "wednesdayWorship": {
+    "enabled": true,
+    "scripture": "느 9 : 1–8",
+    "sermon": "하늘나라 재건 13"
+  },
+  "dawnPrayer": {
+    "enabled": true,
+    "title": "새벽기도회 (얍복강 기도회 5시 50분)",
+    "content": "대림절 묵상"
+  },
+  "districtWorship": {
+    "enabled": true,
+    "showDetails": true,
+    "reports": [
+      { "district": "부여구역1", "districtLeader": "조성순", "location": "조성순", "attendance": 7, "offering": 50000, "scripture": "1168", "nextLeader": "신명순" },
+      { "district": "부여구역2", "districtLeader": "심정숙", "location": "이재선", "attendance": 8, "offering": 50000, "scripture": "155", "nextLeader": "이화순" },
+      { "district": "백강구역", "districtLeader": "김정숙", "location": "김정숙", "attendance": 7, "offering": 55000, "scripture": "130", "nextLeader": "김경순" },
+      { "district": "규암구역", "districtLeader": "장옥금", "location": "이재란", "attendance": 4, "offering": 40000, "scripture": "83", "nextLeader": "강영숙" },
+      { "district": "금봉구역", "districtLeader": "박인규", "location": "이은주", "attendance": 4, "offering": 35000, "scripture": "47", "nextLeader": "정인숙" },
+      { "district": "외리구역", "districtLeader": "김영한", "location": "김영한", "attendance": 6, "offering": 60000, "scripture": "", "nextLeader": "이강순" },
+      { "district": "백자구역", "districtLeader": "임순석", "location": "", "attendance": "", "offering": "", "scripture": "", "nextLeader": "" },
+      { "district": "내리구역", "districtLeader": "이현정", "location": "한미나", "attendance": 6, "offering": 45000, "scripture": "326", "nextLeader": "박정미" }
+    ]
+  },
+  "prayerTopics": [
+    "주님을 기쁘시게, 사람에게 칭찬 듣는 교회.",
+    "성령의 임재로 치유와 회복, 부흥을 주소서",
+    "다음 세대를 세우게 하소서",
+    "날마다 구원받는 수가 더해가게 하소서(3-30-300)",
+    "마중물의 기적이 일어나게 하옵소서. (아프리카 바쿤사 교회)"
+  ],
+  "announcements": [
+    { "order": 1, "content": "대림절 첫째 주일에 오신 모든 분들을 진심으로 환영하고 축복합니다.<br/>뜻깊은 성탄을 맞이합니다. (성탄장식, 성탄버스킹, 성탄전야제, 성탄예배)<br/>대림절 기간은 교단에서 발행한 묵상집으로 새벽기도를 합니다." },
+    { "order": 2, "content": "오늘 저녁예배는 12월 선교예배로 드립니다. (맥시코 조성출 선교사 부부)" },
+    { "order": 3, "content": "12월 월삭일은 화요일 새벽 5시 50분입니다." },
+    { "order": 4, "content": "이번주 금요일 거리 전도는 10시 30분에 군청 앞에서 진행합니다." },
+    { "order": 5, "content": "사랑의 헌금은 논산샘물장애인교회 이해영 목사님 치료비로 전달합니다." },
+    { "order": 6, "content": "2027년도 단기선교를 예정하오니 신청해주시기 바랍니다.<br/>일정: 2027년 9월 13일 ~ 18일(5박 6일), 해당나라: 카작스탄<br/>비용: 1,800,000원, 신청: 박귀원 장로, 신청일: 11월 29일까지" },
+    { "order": 7, "content": "교적부 전산화를 위해 협력해 주시기 바랍니다. (사진촬영, 개인정보기록)" },
+    { "order": 8, "content": "지난 주일 등록하신 분 (26-37 이점순 씨 — 이상덕 인도)" },
+    { "order": 0, "content": "12월 예배봉사<br/>안내: 전길식 권사, 이희경 권사<br/>헌금: 최윤태 안수집사, 유순이 권사" }
+  ],
+  "memoryVerse": {
+    "text": "예수께서 대답하여 이르시되 기록되었으되",
+    "content": "사람이 떡으로만 살 것이 아니요<br/>하나님의 입으로부터 나오는 모든 말씀으로 살 것이라",
+    "reference": "마태복음 4 : 4"
+  },
+  "offerings": {
+    "tithe": ["권업순", "김경순", "김수부(강봉순)", "민경태(이화순)", "박귀원(이은주)", "박주원", "유사라", "윤유동(신명순)", "이만재(오수옥)", "이재란", "홍희자"],
+    "thousandOffer": ["강봉순", "김금자", "김낙준", "김태희", "박귀원", "박대찬", "박대헌", "박주원", "박창균(조성순)", "송봉수", "송호성", "심삼용(김정숙)", "여은숙", "이상덕(박순임)", "최윤태", "최혜경", "황근숙"],
+    "thanks": ["민경태(이화순)", "박순임", "송원옥", "신인영", "심정숙", "유제균(박인규)", "이경은", "이점순", "전윤서", "최윤태(유순이)", "최혜경", "표경애", "한미나", "무명"],
+    "mission": ["고동호(윤경숙)", "민경태(이화순)", "한미나", "무명"],
+    "harvestThanks": ["박명규"],
+    "scholarship": ["권업순", "신명순", "유제균(박인규)", "이종래"],
+    "relief": ["신명순", "장옥금"],
+    "flower": ["권업순", "신명순", "오수옥"],
+    "building": ["윤유동(신명순)"],
+    "loveGift": ["고승수(이영희)", "신명순", "심정숙", "이상덕", "이생현(문평화)", "전길식(이희경)", "조성돈(김경옥)", "3차 헌금 2,052,000원", "1, 2, 3차 총합계 3,105,000원"]
+  }
+}
