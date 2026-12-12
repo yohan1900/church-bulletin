@@ -499,6 +499,7 @@ class BulletinRenderer {
       { label: '어린이선교', keys: ['childrenMission'] },
       { label: '카페헌금', keys: ['cafeMission'] },
       { label: '장학헌금', keys: ['scholarship'] },
+      { label: '멕시코 신학생 장학금', keys: ['mexicoScholarship'] },
       { label: '구제헌금', keys: ['relief'] },
       { label: '강단화분', keys: ['platformDecor'] },
       { label: '꽃꽂이', keys: ['flower', 'flowers'] },

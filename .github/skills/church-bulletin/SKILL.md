@@ -246,6 +246,8 @@ argument-hint: '주보 원고 텍스트 또는 날짜'
 | 건축헌금 | `building` |
 | 선교헌금 | `mission` |
 | 장학헌금 | `scholarship` |
+| 멕시코 신학생 장학금 | `mexicoScholarship` |
+| 카페헌금 | `cafeMission` |
 | 구제헌금 | `relief` |
 | 꽃꽂이 | `flower` |
 | 강단화분 | `platformDecor` |
