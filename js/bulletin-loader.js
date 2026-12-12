@@ -11,7 +11,7 @@ class BulletinLoader {
   // 특정 날짜의 주보 불러오기
   async loadBulletin(date) {
     try {
-      const response = await fetch(`data/bulletins/${date}.json`);
+      const response = await fetch(`data/bulletins/${date}.json`, { cache: 'no-cache' });
       if (!response.ok) {
         throw new Error(`주보를 찾을 수 없습니다: ${date}`);
       }
@@ -26,7 +26,7 @@ class BulletinLoader {
   // 최신 주보 불러오기 (가장 최근 날짜)
   async loadLatestBulletin() {
     try {
-      const response = await fetch('data/bulletins.json');
+      const response = await fetch('data/bulletins.json', { cache: 'no-cache' });
       if (!response.ok) {
         // bulletins.json이 없으면 기본값 사용
         return await this.loadBulletin('2025-11-23');
@@ -114,7 +114,7 @@ class BulletinLoader {
   // 모든 주보 목록 가져오기
   async getBulletinList() {
     try {
-      const response = await fetch('data/bulletins.json');
+      const response = await fetch('data/bulletins.json', { cache: 'no-cache' });
       if (!response.ok) {
         this.bulletinList = [{
           date: '2025-11-23',
