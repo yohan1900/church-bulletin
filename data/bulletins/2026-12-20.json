@@ -1,0 +1,313 @@
+{
+  "date": "2026-12-20",
+  "volume": "6",
+  "issue": "51",
+  "title": "대림절 넷째주일",
+  "morningWorship": {
+    "leader": "이상덕 목사",
+    "order": [
+      {
+        "type": "hymn",
+        "label": "시작송",
+        "content": "38장(1) (다같이)"
+      },
+      {
+        "type": "responsive",
+        "label": "성시교독",
+        "content": "118번 구주강림 4 (다같이)"
+      },
+      {
+        "type": "creed",
+        "label": "신앙고백",
+        "content": "사도신경 (다같이)"
+      },
+      {
+        "type": "hymn",
+        "label": "찬송",
+        "content": "80장 (다같이)"
+      },
+      {
+        "type": "prayer",
+        "label": "중보의 기도",
+        "content": "박영란 권사<br/>최윤태 안수집사"
+      },
+      {
+        "type": "scripture",
+        "label": "성경봉독",
+        "content": "이사야 52 : 7–10 (사회자)"
+      },
+      {
+        "type": "special",
+        "label": "특별찬송",
+        "content": "비전찬양대"
+      },
+      {
+        "type": "news",
+        "label": "교회소식",
+        "content": "담임목사"
+      },
+      {
+        "type": "offering",
+        "label": "봉헌",
+        "content": "450장(1,5절) (다같이)"
+      },
+      {
+        "type": "pastoralPrayer",
+        "label": "목양의 기도",
+        "content": "담임목사"
+      },
+      {
+        "type": "sermon",
+        "label": "설교",
+        "content": "아름다운 발걸음이여 !<br/>담임목사"
+      },
+      {
+        "type": "hymn",
+        "label": "찬송",
+        "content": "저 멀리 뵈는 나의 시온성 (다같이)"
+      },
+      {
+        "type": "benediction",
+        "label": "축복의 기도",
+        "content": "담임목사"
+      }
+    ],
+    "nextWeekPrayer": [
+      {
+        "part": "성탄낮예배 기도",
+        "person": "박귀원 장로"
+      },
+      {
+        "part": "다음주일 1부 기도",
+        "person": "김정명 집사"
+      },
+      {
+        "part": "다음주일 2부 기도",
+        "person": "조성돈 장로"
+      }
+    ],
+    "worshipCommittee": {
+      "month": "12월",
+      "ushers": "전길식 권사, 이희경 권사",
+      "offering": "최윤태 안수집사, 유순이 권사"
+    }
+  },
+  "eveningWorship": {
+    "enabled": true,
+    "prayer": "이경은 집사",
+    "nextPrayer": "송원옥 집사",
+    "scripture": "누가복음 2 : 36–38",
+    "sermon": "주께 소망을 두는 자",
+    "special": "외리구역 (다음: 백자구역)",
+    "hymns": [
+      "488장",
+      "354장"
+    ]
+  },
+  "wednesdayWorship": {
+    "enabled": true,
+    "scripture": "누가복음 10 : 1–39",
+    "sermon": "하늘나라 재건 16"
+  },
+  "dawnPrayer": {
+    "enabled": true,
+    "title": "새벽기도회 (얍복강 기도회 5시 50분)",
+    "content": "대림절 묵상"
+  },
+  "districtWorship": {
+    "enabled": true,
+    "showDetails": true,
+    "reports": [
+      {
+        "district": "부여구역1",
+        "districtLeader": "조성순",
+        "location": "전순영",
+        "attendance": 7,
+        "offering": 60000,
+        "scripture": "468",
+        "nextLeader": "서이석"
+      },
+      {
+        "district": "부여구역2",
+        "districtLeader": "심정숙",
+        "location": "임희자",
+        "attendance": 8,
+        "offering": 40000,
+        "scripture": "273",
+        "nextLeader": "정정순"
+      },
+      {
+        "district": "백강구역",
+        "districtLeader": "김정숙",
+        "location": "신현식",
+        "attendance": 4,
+        "offering": 40000,
+        "scripture": "118",
+        "nextLeader": "최양숙"
+      },
+      {
+        "district": "규암구역",
+        "districtLeader": "장옥금",
+        "location": "장옥금",
+        "attendance": 6,
+        "offering": 55000,
+        "scripture": "72",
+        "nextLeader": "이인자"
+      },
+      {
+        "district": "금봉구역",
+        "districtLeader": "박인규",
+        "location": "이수아",
+        "attendance": 5,
+        "offering": 45000,
+        "scripture": "85",
+        "nextLeader": "박영란"
+      },
+      {
+        "district": "외리구역",
+        "districtLeader": "김영한",
+        "location": "유순이",
+        "attendance": 4,
+        "offering": 40000,
+        "scripture": "70",
+        "nextLeader": "강봉순"
+      },
+      {
+        "district": "백자구역",
+        "districtLeader": "임순석",
+        "location": "이영희",
+        "attendance": 3,
+        "offering": 25000,
+        "scripture": "84",
+        "nextLeader": "김기옥"
+      },
+      {
+        "district": "내리구역",
+        "districtLeader": "이현정",
+        "location": "김인순",
+        "attendance": 5,
+        "offering": 35000,
+        "scripture": "385",
+        "nextLeader": "이현정"
+      }
+    ]
+  },
+  "prayerTopics": [
+    "주님을 기쁘시게, 사람에게 칭찬 듣는 교회.",
+    "성령의 임재로 치유와 회복, 부흥을 주소서",
+    "다음 세대를 세우게 하소서",
+    "날마다 구원받는 수가 더해가게 하소서(3-30-300)",
+    "마중물의 기적이 일어나게 하옵소서. (아프리카 바쿤사 교회)"
+  ],
+  "announcements": [
+    {
+      "order": 1,
+      "content": "대림절 넷째 주일에 오신 모든 분들을 진심으로 환영하고 축복합니다."
+    },
+    {
+      "order": 2,
+      "content": "대림절 기간 자신을 돌아보며 말씀과 기도로 잘 세워지기를 바랍니다."
+    },
+    {
+      "order": 3,
+      "content": "성탄의 기쁨을 회복하고, 성탄의 소식을 전하는 행사가 있습니다.<br/>이번 주 수요예배는 없으며 목요 성탄전야예배로 드립니다. (오후 7시)<br/>성탄버스킹(24일, 목, 오전 11시), 성탄전야예배 및 발표회 (오후 7시)<br/>성탄감사예배(25일, 금, 11시 통합예배)에 가족과 이웃을 초청합니다."
+    },
+    {
+      "order": 4,
+      "content": "한 해를 마무리하고 새해를 준비하는 정기총회를 위해 기도 바랍니다.<br/>기관 총회(13일에서 26일), 정책당회 및 예결위(29일), 사무총회(31일)<br/>총회를 마치신 기관은 결과 보고서를 제출해 주시기 바랍니다. (파일)"
+    },
+    {
+      "order": 5,
+      "content": "이번 주 금요일 거리 전도는 10시 30분에 새 시장 앞에서 진행합니다."
+    },
+    {
+      "order": 6,
+      "content": "이번 성탄절 주간과 신년 첫 주간 구역예배는 쉬도록 합니다."
+    },
+    {
+      "order": 7,
+      "content": "지난 주일 등록하신 분 (26-41 이택상 권사 — 박영란 권사)"
+    }
+  ],
+  "memoryVerse": {
+    "text": "보내심을 받지 아니하였으면 어찌 전파하리요 기록된 바 아름답도다 좋은 소식을 전하는 자들의 발이여 함과 같으니라",
+    "reference": "로마서 10 : 15"
+  },
+  "offerings": {
+    "tithe": [
+      "김경순",
+      "김수부(강봉순)",
+      "박대찬",
+      "박에스더",
+      "박에스라",
+      "박주원",
+      "박창균(조성순)",
+      "신복남",
+      "오세웅(김기옥)",
+      "오숙자",
+      "이상덕(박순임)",
+      "이종래",
+      "홍희자"
+    ],
+    "thousandOffer": [
+      "김금자",
+      "김낙준",
+      "박귀원",
+      "박창균(조성순)",
+      "서민자",
+      "송봉수",
+      "송호성",
+      "심삼용(김정숙)",
+      "이상덕(박순임)",
+      "최영근(최성근)",
+      "최윤태",
+      "최혜경",
+      "황근숙"
+    ],
+    "thanks": [
+      "김경순",
+      "박순남",
+      "박창균(조성순)",
+      "서민자",
+      "송원옥",
+      "신인영",
+      "심정숙",
+      "안춘자(민채린)",
+      "유제균(박인규)",
+      "윤광옥",
+      "이생현",
+      "이재란",
+      "최윤태(유순이)",
+      "최혜경",
+      "표경애",
+      "한미나",
+      "무명"
+    ],
+    "mission": [
+      "고동호(윤경숙)",
+      "이화죽",
+      "무명"
+    ],
+    "scholarship": [
+      "이상덕(박순임)",
+      "최양숙"
+    ],
+    "building": [
+      "김태희",
+      "유경민",
+      "부여1구역"
+    ],
+    "christmas": [
+      "이종래"
+    ],
+    "flower": [
+      "강봉순",
+      "박순임",
+      "박인규"
+    ],
+    "relief": [
+      "이상덕(박순임)",
+      "무명"
+    ]
+  }
+}

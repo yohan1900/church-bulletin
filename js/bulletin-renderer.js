@@ -502,6 +502,7 @@ class BulletinRenderer {
       { label: '멕시코 신학생 장학금', keys: ['mexicoScholarship'] },
       { label: '구제헌금', keys: ['relief'] },
       { label: '강단화분', keys: ['platformDecor'] },
+      { label: '성탄헌금', keys: ['christmas', 'christmasOffering'] },
       { label: '꽃꽂이', keys: ['flower', 'flowers'] },
       { label: '수련회찬조금', keys: ['retreatContribution', 'retreat', 'retreatOffering'] },
       { label: '운동회찬조', keys: ['sportsContribution'] },
