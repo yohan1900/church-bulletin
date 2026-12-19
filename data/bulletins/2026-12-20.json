@@ -106,8 +106,8 @@
   },
   "wednesdayWorship": {
     "enabled": true,
-    "scripture": "누가복음 10 : 1–39",
-    "sermon": "하늘나라 재건 16"
+    "title": "목요일 성탄전야예배",
+    "info": ""
   },
   "dawnPrayer": {
     "enabled": true,

@@ -227,7 +227,7 @@ class BulletinRenderer {
       if (info) info.style.display = 'none';
       if (table) table.style.display = 'none';
       return;
-    }    if (title) title.style.display = 'block';
+    }    if (title) { title.style.display = 'block'; if (data.title) title.textContent = data.title; }
     
     // 예배시간 및 특별행사 정보 표시
     if (info) {
@@ -240,7 +240,7 @@ class BulletinRenderer {
         if (data.sermon && !data.scripture) {
           infoHTML += `<li>${data.sermon}</li>`;
         }
-      } else {
+      } else if (data.info === undefined) {
         // 일반 수요예배는 예배시간 표시
         infoHTML += `<li style="color: #ffffff; font-weight: bold;">예배시간: 오후 7시 30분</li>`;
       }
